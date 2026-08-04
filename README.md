@@ -1,13 +1,9 @@
 # Teslo API: Docker Multi-Stage Builds y NestJS
 
 <p align="center">
-  <a href="https://www.docker.com/" target="blank">
-    <img src="https://cdn.simpleicons.org/docker/2496ED" width="130" alt="Docker Logo" />
-  </a>
+  <img src="https://cdn.simpleicons.org/nestjs/E0234E" alt="NestJS" width="110" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://nestjs.com/" target="blank">
-    <img src="https://cdn.simpleicons.org/nestjs/E0234E" width="130" alt="NestJS Logo" />
-  </a>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="140" />
 </p>
 
 <p align="center">
