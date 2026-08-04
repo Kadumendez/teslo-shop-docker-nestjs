@@ -1,0 +1,15 @@
+Nota: Este es el comando para subir la imagen a Docker Hub con soporte multi-arquitectura, el cual usa el archivo docker-compose.prod.yml para producción:
+
+```
+docker buildx build `
+  --platform linux/amd64,linux/arm64 `
+  --target prod `
+  -t kadudesposorio/teslo-shop-backend:latest `
+  . `
+  --push
+```
+ó:
+
+```
+docker buildx build --platform linux/amd64,linux/arm64 -t kadudesposorio/teslo-shop:1.0.0 . --push
+```
